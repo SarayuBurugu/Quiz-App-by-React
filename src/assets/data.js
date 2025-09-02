@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "What is the default file extension for React components?",
+    option1: ".html",
+    option2: ".jsx",
+    option3: ".css",
+    option4: ".txt",
+    ans: 2,
+  },
+  {
+    question: "What is React?",
+    option1: "A database",
+    option2: "A CSS framework",
+    option3: "A JavaScript library for building user interfaces",
+    option4: "A backend framework",
+    ans: 3,
+  },
+  {
+    question: "In React, which command starts the development server?",
+    option1: "npm start",
+    option2: "npm run dev",
+    option3: "npm build",
+    option4: "npm run test",
+    ans: 2,
+  },
+  {
+    question: "Which of these is NOT a React feature?",
+    option1: "Virtual DOM",
+    option2: "Reusable Components",
+    option3: "One-way Data Binding",
+    option4: "Relational Database",
+    ans: 4,
+  },
+  {
+    question: "Which company maintains React?",
+    option1: "Google",
+    option2: "Facebook",
+    option3: "Microsoft",
+    option4: "Twitter",
+    ans: 2,
+  },
+];
